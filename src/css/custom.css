@@ -1,0 +1,27 @@
+/**
+ * Nuclear POS documentation theme.
+ * Colors generated from primary #7f56d9 using Docusaurus color generator.
+ */
+
+:root {
+  --ifm-color-primary: #7f56d9;
+  --ifm-color-primary-dark: #6d3fd2;
+  --ifm-color-primary-darker: #6436cc;
+  --ifm-color-primary-darkest: #532ca8;
+  --ifm-color-primary-light: #916de0;
+  --ifm-color-primary-lighter: #9a79e3;
+  --ifm-color-primary-lightest: #b49eeb;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #9b7be8;
+  --ifm-color-primary-dark: #8560e3;
+  --ifm-color-primary-darker: #7a53e1;
+  --ifm-color-primary-darkest: #5c2dd7;
+  --ifm-color-primary-light: #b196ed;
+  --ifm-color-primary-lighter: #bca3ef;
+  --ifm-color-primary-lightest: #ddd0f7;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
