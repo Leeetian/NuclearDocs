@@ -62,6 +62,13 @@ const sidebars: SidebarsConfig = {
     },
   ],
 
+  // FAQ sidebar
+  faq: [
+    'faq/tier-1',
+    'faq/tier-2',
+    'faq/tier-3',
+  ],
+
   // Developer Docs sidebar
   developerDocs: [
     {

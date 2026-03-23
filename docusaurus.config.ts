@@ -75,6 +75,12 @@ const config: Config = {
           position: 'left',
           label: 'Developer Docs',
         },
+        {
+          type: 'docSidebar',
+          sidebarId: 'faq',
+          position: 'left',
+          label: 'FAQ',
+        },
       ],
     },
     footer: {
